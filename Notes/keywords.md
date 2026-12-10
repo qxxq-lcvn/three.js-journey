@@ -15,4 +15,7 @@
 - Material - how the surface of the mesh looks.
 - `MeshBasicMaterial` - no adding any lights to scene, default one is white material.
 - Frustum - a mathematical term meaning a four-sided rectangular pyramid with the top cut off.
+- Components - anything can be placed into the scene (cube, camera, scene itself).
+- Systems - things operate on components or other systems.
+- Project Matrix - a mathematical object that camera uses to store its frustum.
 - 
