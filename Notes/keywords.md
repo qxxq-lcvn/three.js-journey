@@ -1,0 +1,18 @@
+## Day 1
+- `type='module'` - tells the browser we’re writing JavaScript modules &  the browser will automatically defer running this file until the HTML has been parsed.
+- `<canvas>` - where all three.js elements being rendered inside.
+- `scene` -  a coordinate system called World Space, which is our main frame of reference when working with visible objects in three.js.
+- Origin - the very center of the scene which is the point (0,0,0) fo the coordinate system.
+- Scene graph - a tree structure with the scene at the top.
+- Projection - techniques to convert the scene graphic into a human vision format.
+- `PespectiveCamera` - the 3D equivalent of a camera in the real world and uses many of the same concepts and terminology (FOV, aspect ratio, near, far).
+- `OrthographicCamera` - the 2D scenes or UI that overlay a 3D scene.
+- Render - a result picture.
+- `WebGLRenderer` - renders scenes using WebGL2.
+- Mesh - most common visible object used in 3D computer graphics (Other kinds like line, shape, sprite, particle).
+- Geometry - shape of the mesh.
+- `BoxBufferGeometry` - a geometry type with parameters of length, width and depth.
+- Material - how the surface of the mesh looks.
+- `MeshBasicMaterial` - no adding any lights to scene, default one is white material.
+- Frustum - a mathematical term meaning a four-sided rectangular pyramid with the top cut off.
+- 
